@@ -15,5 +15,6 @@
   "vim-airline": { "branch": "master", "commit": "8dc1bd0a116de527f6bc58c1d04386ba357c624f" },
   "vim-css-color": { "branch": "master", "commit": "14fd934cdd9ca1ac0e53511094e612eb9bace373" },
   "vim-surround": { "branch": "master", "commit": "3d188ed2113431cf8dac77be61b842acb64433d9" },
+  "vimtex": { "branch": "master", "commit": "42873e106035627818982e739faf124a660d84d8" },
   "which-key.nvim": { "branch": "main", "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a" }
 }
